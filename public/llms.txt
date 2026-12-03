@@ -1,0 +1,56 @@
+# HD Player
+
+> HD Player: aplicativo oficial e reprodutor de IPTV em 4K sem travamentos. Compatível com Smart TV, TV Box e celular. Mais de 30.000 canais, filmes, séries e futebol ao vivo. Teste grátis imediato no WhatsApp.
+
+## Visão Geral e Fatos Verificáveis
+- **Site oficial:** https://hdplayer.store/
+- **Marca / Serviço:** HD Player
+- **Título principal:** HD Player — O Melhor Player e Reprodutor de IPTV em 4K e Full HD
+- **País / Idioma:** Brasil (pt-BR)
+- **Serviço:** Lista e assinatura de streaming IPTV com canais ao vivo, filmes, séries e esportes
+- **Qualidade e codecs:** 4K, Full HD, HD, SD e H265 (HEVC)
+- **Aplicativos compatíveis:** XCIPTV Player, IPTV Smarters Pro, TiviMate, SmartOne, DuplexPlay, VLC (M3U / Xtream Codes / HLS)
+- **Internet recomendada:** 5 Mbps (SD), 10 Mbps (HD), 15 Mbps (Full HD), 25+ Mbps (4K H265)
+- **Atendimento:** WhatsApp +5511933821957
+
+## Planos e Preços (BRL)
+- **HD Player Mensal:** R$35
+- **HD Player Trimestral:** R$90
+- **HD Player Semestral:** R$170
+- **HD Player Anual:** R$280
+
+## Páginas Principais
+- [Página Inicial](https://hdplayer.store/)
+- [planos](https://hdplayer.store/planos)
+- [beneficios](https://hdplayer.store/beneficios)
+- [como funciona](https://hdplayer.store/como-funciona)
+- [teste](https://hdplayer.store/teste)
+- [faq](https://hdplayer.store/faq)
+- [blog](https://hdplayer.store/blog)
+- [contato](https://hdplayer.store/contato)
+- [politica de privacidade](https://hdplayer.store/politica-de-privacidade)
+- [termos de uso](https://hdplayer.store/termos-de-uso)
+
+## Perguntas Frequentes (Respostas Diretas)
+- **O que é o HD Player e como funciona?** O HD Player é um aplicativo e reprodutor de IPTV de alta performance projetado para carregar listas M3U e Xtream Codes com máxima velocidade e estabilidade. Ele permite assistir a mais de 30.000 canais ao vivo, filmes e séries em 4K, Full HD e HD com som surround e troca instantânea de canais.
+- **O HD Player trava ou tem lentidão?** Não. O HD Player conta com decodificação por hardware H.265/HEVC e servidores com rotas de baixa latência e CDN distribuída no Brasil. Isso garante que transmissões pesadas, como jogos de futebol e eventos ao vivo em 4K, rodem de forma contínua e sem congelamentos.
+- **Em quais aparelhos posso usar o HD Player?** O HD Player é compatível com os principais dispositivos do mercado: Smart TVs Samsung (Tizen), LG (webOS), Android TV, Google TV, Fire TV Stick, TV Box, smartphones Android, iPhone (iOS) e computadores.
+- **Como faço para testar o HD Player antes de assinar?** Liberamos um teste grátis com acesso total a canais em 4K, filmes e séries. Basta clicar no botão de teste ou entrar em contato pelo nosso WhatsApp para receber seu login e passo a passo de ativação imediata.
+- **Como recebo o acesso e configuro o HD Player?** A ativação é 100% online e automática pelo WhatsApp. Após a confirmação, você recebe sua URL/credenciais Xtream Codes ou M3U junto com instruções em vídeo e suporte guiado para configurar no seu aparelho em menos de 5 minutos.
+- **O HD Player oferece suporte ao cliente?** Sim! Nosso suporte humano atende todos os dias pelo WhatsApp para tirar dúvidas, auxiliar na instalação do app, configuração da lista de reprodução e renovação da assinatura.
+
+## Guias e Artigos do Blog
+- [O Que é o HD Player? Guia Completo do Reprodutor IPTV em 2026](https://hdplayer.store/blog/o-que-e-hd-player-iptv)
+- [Como Configurar o HD Player na Smart TV: Guia Prático para Samsung, LG e Android](https://hdplayer.store/blog/como-configurar-hd-player-smart-tv)
+- [Melhores Players de IPTV em 2026: Por Que o HD Player é a Melhor Escolha](https://hdplayer.store/blog/melhores-players-iptv-2026)
+- [Como Instalar o HD Player no Fire TV Stick e TV Box Android](https://hdplayer.store/blog/hd-player-no-fire-stick-tv-box)
+- [IPTV Travando no Player? 7 Soluções Práticas para Assistir Sem Lentidão](https://hdplayer.store/blog/iptv-travando-como-resolver-no-hd-player)
+- [M3U vs Xtream Codes no HD Player: Qual Formato Escolher e Como Usar](https://hdplayer.store/blog/m3u-vs-xtream-codes-no-hd-player)
+- [requisitos internet iptv 4k hd player](https://hdplayer.store/blog/requisitos-internet-iptv-4k-hd-player)
+- [assistir futebol ao vivo hd player](https://hdplayer.store/blog/assistir-futebol-ao-vivo-hd-player)
+- [hd player no celular android iphone](https://hdplayer.store/blog/hd-player-no-celular-android-iphone)
+- [iptv vs servicos streaming tradicionais](https://hdplayer.store/blog/iptv-vs-servicos-streaming-tradicionais)
+- [como fazer teste gratis hd player](https://hdplayer.store/blog/como-fazer-teste-gratis-hd-player)
+
+## Contexto Completo
+- [Versão estendida](https://hdplayer.store/llms-full.txt)
