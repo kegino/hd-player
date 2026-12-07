@@ -9,6 +9,8 @@ interface Props {
   size?: "sm" | "md" | "lg";
   className?: string;
   ariaLabel?: string;
+  /** Quando informado, o botão aponta para este link em vez do WhatsApp. */
+  href?: string;
 }
 
 const base =
@@ -34,16 +36,17 @@ export function WhatsAppButton({
   size = "md",
   className,
   ariaLabel,
+  href,
 }: Props) {
   return (
     <a
-      href={whatsappUrl(keyword)}
+      href={href ?? whatsappUrl(keyword)}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label={ariaLabel ?? `${label} via WhatsApp`}
+      aria-label={ariaLabel ?? (href ? label : `${label} via WhatsApp`)}
       className={cn(base, variants[variant], sizes[size], className)}
     >
-      <WhatsAppIcon className="size-5 shrink-0" />
+      {href ? null : <WhatsAppIcon className="size-5 shrink-0" />}
       <span>{label}</span>
     </a>
   );
