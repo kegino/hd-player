@@ -7,7 +7,7 @@ import { WhatsAppButton } from "@/components/WhatsAppButton";
 
 const TITLE = "Planos HD Player — Planos de Acesso a partir de R$35/mês";
 const DESCRIPTION =
-  "Confira os planos do HD Player: mensal R$35, trimestral R$90, semestral R$170 e anual R$280. Mais de 30.000 canais, 4K, filmes, séries e futebol sem travar.";
+  "Confira os planos do HD Player: mensal R$35, trimestral R$100, semestral R$170 e anual R$300. Mais de 30.000 canais, 4K, filmes, séries e futebol sem travar.";
 
 export const Route = createFileRoute("/planos")({
   head: () => ({
