@@ -110,6 +110,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
+      { rel: "alternate", type: "text/plain", title: "LLMs Context", href: "/llms.txt" },
       { rel: "stylesheet", href: appCss },
       { rel: "icon", type: "image/svg+xml", href: "/favicon.svg?v=hdplayer" },
       { rel: "icon", type: "image/webp", href: "/logo-hdplayer.webp?v=hdplayer" },
@@ -118,6 +119,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "alternate", type: "application/rss+xml", title: "HD Player — Blog", href: "/rss.xml" },
     ],
     scripts: [
+      { type: "application/ld+json", children: "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"HD Player — O Melhor Player e Reprodutor de IPTV em 4K e Full HD\",\"description\":\"HD Player: aplicativo oficial e reprodutor de IPTV em 4K sem travamentos. Compatível com Smart TV, TV Box e celular. Mais de 30.000 canais, filmes, séries e futebol ao vivo. Teste grátis imediato no WhatsApp.\",\"url\":\"https://hdplayer.store/\",\"inLanguage\":\"pt-BR\",\"about\":{\"@type\":\"Thing\",\"name\":\"HD Player\",\"description\":\"HD Player: aplicativo oficial e reprodutor de IPTV em 4K sem travamentos. Compatível com Smart TV, TV Box e celular. Mais de 30.000 canais, filmes, séries e futebol ao vivo. Teste grátis imediato no WhatsApp.\"},\"speakable\":{\"@type\":\"SpeakableSpecification\",\"cssSelector\":[\"h1\",\"h2\",\"main p\"]}}" },
       { type: "application/ld+json", children: JSON.stringify(orgSchema) },
       { type: "application/ld+json", children: JSON.stringify(siteSchema) },
     ],
