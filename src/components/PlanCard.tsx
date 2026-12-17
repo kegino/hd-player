@@ -1,7 +1,6 @@
 import { CHECKOUT_URL } from "@/lib/whatsapp";
 import { Check, Star } from "lucide-react";
 import { WhatsAppButton } from "./WhatsAppButton";
-import { CHECKOUT_URL } from "@/lib/whatsapp";
 import { cn } from "@/lib/utils";
 
 export interface Plan {
@@ -84,3 +83,4 @@ export function PlanCard({ plan }: { plan: Plan }) {
     </article>
   );
 }
+

@@ -13,4 +13,4 @@ export function whatsappUrl(keyword: string = "HD Player"): string {
 }
 
 
-export const CHECKOUT_URL = "https://cliente.connectword.online/assinar?codigo=PROMO35-M4Z8Q3&ref=hd-player";
+
